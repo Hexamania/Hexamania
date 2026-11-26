@@ -5,7 +5,7 @@
   drop this file in as README.md, and you're live.
 -->
 
-<h1 align="center">Hi, I'm [YOUR_NAME]</h1>
+<h1 align="center">Hi, I'm Hexamania</h1>
 <p align="center">
   <b>A 13-year-old developer exploring coding, AI, IT & CyberSecurity</b>
 </p>
@@ -38,11 +38,11 @@
 
 ### About Me
 
-- 👋 I'm **[YOUR_NAME]**, a 13-year-old developer from [YOUR_CITY / COUNTRY].
+- 👋 I'm **Hexamania**, a 13-year-old developer from Manila in the Philippines.
 - 💻 I code in **Python**, **JavaScript**, and **HTML/CSS**.
 - 🤖 I'm diving into **AI & Machine Learning** (neural networks, LLMs, computer vision).
 - 🔐 I'm interested in **IT & CyberSecurity** (network basics, ethical hacking concepts, digital safety).
-- 🌱 Currently learning: **[CURRENT_LANGUAGE_OR_TOOL]**.
+- 🌱 Currently learning: **Python**.
 - 🎯 Goal: Build useful tools, learn how computers & networks really work, and share what I learn.
 
 ---
@@ -87,9 +87,9 @@
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| [PROJECT_NAME_1](https://github.com/Hexamania/[REPO_1]) | Short description of what it does | Python, AI |
-| [PROJECT_NAME_2](https://github.com/Hexamania/[REPO_2]) | Short description of what it does | JavaScript, Web |
-| [PROJECT_NAME_3](https://github.com/Hexamania/[REPO_3]) | Short description of what it does | Bash, Security |
+| [mc-ai-bot](https://github.com/Hexamania/mc-ai-bot) | Hobby Project | JS, AI Used |
+| [kernel_transsion_ums9230](https://github.com/Hexamania/kernel_transsion_ums9230) | kernel to fix oneui9 gpu bug | C, AI Used |
+| [visualsfabric](https://github.com/Hexamania/visualsfabric) | Visuals Focused Minecraft Client | Java, AI Used |
 
 > Replace the table above with your real repos. Pin your best 3–6 projects on your GitHub profile page.
 
@@ -107,16 +107,16 @@
 ### Connect with Me
 
 <p align="center">
-  <a href="https://twitter.com/[YOUR_HANDLE]">
+  <a href="https://twitter.com/soon">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
   </a>
-  <a href="https://linkedin.com/in/[YOUR_HANDLE]">
+  <a href="https://linkedin.com/in/soon">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://discord.com/users/[YOUR_ID]">
+  <a href="https://discord.com/users/1054689675320762398">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
   </a>
-  <a href="mailto:[YOUR_EMAIL]">
+  <a href="mailto:soon">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 </p>
