@@ -29,7 +29,7 @@
   <a href="#">
     <img src="https://img.shields.io/badge/CyberSecurity-Learning-1E1E1E?style=for-the-badge&logo=metasploit&logoColor=white" alt="CyberSecurity">
   </a>
-  <a href="mailto:[YOUR_EMAIL]">
+  <a href="mailto:[Hexamania.git@gmail.com]">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
 </p>
@@ -114,7 +114,7 @@
   <a href="https://discord.com/users/1054689675320762398">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
   </a>
-  <a href="mailto:soon">
+  <a href="mailto:Hexamania.git@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
 </p>
