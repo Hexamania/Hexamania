@@ -91,8 +91,6 @@
 | [kernel_transsion_ums9230](https://github.com/Hexamania/kernel_transsion_ums9230) | kernel to fix oneui9 gpu bug | C, AI Used |
 | [visualsfabric](https://github.com/Hexamania/visualsfabric) | Visuals Focused Minecraft Client | Java, AI Used |
 
-> Replace the table above with your real repos. Pin your best 3–6 projects on your GitHub profile page.
-
 ---
 
 ### GitHub Stats
